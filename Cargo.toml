@@ -6,6 +6,6 @@ description = "a calligraphic programming language"
 authors = ["David Golembiowski <dmgolembiowski@gmail.com>"]
 repository = "https://nest.pijul.com/pencil-lang/pencil-lang"
 license-file = "composite-hippocratic-license.md"
-rust-version = "1.91.0-nightly"
+rust-version = "1.91.0"
 
 [dependencies]
