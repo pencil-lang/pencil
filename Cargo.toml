@@ -1,0 +1,11 @@
+[package]
+name = "pencil-lang"
+version = "0.0.0-rc"
+edition = "2024"
+description = "a calligraphic programming language"
+authors = ["David Golembiowski <dmgolembiowski@gmail.com>"]
+repository = "https://nest.pijul.com/pencil-lang/pencil-lang"
+license-file = "composite-hippocratic-license.md"
+rust-version = "1.91.0-nightly"
+
+[dependencies]
